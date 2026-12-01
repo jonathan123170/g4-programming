@@ -1,5 +1,2 @@
-i =1
-n = int(input("Please enter a number:"))
-while i <= n:
-    i += i
-    print(i)
+range (10)
+print(range (10))

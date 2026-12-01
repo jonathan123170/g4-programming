@@ -6,15 +6,12 @@ Instructor: <Mr. Burgess>
 """
 
 def n_fibonacci():
+    x = 0
+    y = 1
     n = int(input("Please enter a absolute whole number:"))
-    t = 1
-    p = 1
-    for i in range(0,n,p+t):
-        p = i
-        t =+ t
-        i = n
-        i += n
-        print(i)
+    for _ in range(n):
+        print (x)
+        x, y = y, x + y
 
 
 
